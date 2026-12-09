@@ -1,20 +1,20 @@
 {
-  "name": "cassio",
-  "package": "cassio",
-  "version": "1.0.0",
-  "title": "مكتبة cassio — مكتبة cassio للغة APL للغة APL",
-  "description": "مكتبة cassio للغة APL. كلمات عربية للغة APL تلف حزمة cassio.",
-  "entry": "cassio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cassio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cassio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cassio"
+ "name": "cassio",
+ "package": "cassio",
+ "version": "1.0.0",
+ "title": "مكتبة cassio للغة APL",
+ "description": "مكتبة cassio للغة APL. كلمات عربية للغة APL تلف حزمة cassio.",
+ "entry": "cassio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cassio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cassio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cassio"
 }
